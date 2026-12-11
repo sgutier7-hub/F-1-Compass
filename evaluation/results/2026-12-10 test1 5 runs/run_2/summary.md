@@ -1,0 +1,50 @@
+# F-1 Compass: retrieval comparison (50 questions)
+
+Answer model: gpt-5.4-mini. Judge: gpt-5.4-mini (1 votes). Accuracy = share graded correct; score counts partial as half. Graded against the answer key for 50 questions: correct = every key point and nothing wrong; partial = at least half and nothing wrong.
+
+| | Hybrid + LLM reranker + scope check, apply the rules + school guidance + status notes, 8 passages |
+|---|---|
+| **Accuracy, all** | **76%** |
+| Score (partial = ½) | 76% |
+| Answer-key points covered | 92% |
+| Said something the key rules out, or another error | 12 |
+| Accuracy, normal questions | 72% |
+| Accuracy, tricky questions | 73% |
+| Accuracy, should decline | 90% |
+| Wrongly declined (in-scope questions) | 0 |
+| Answered when it should decline | 0 |
+| In-scope questions the scope check sent away | 0 |
+| Time per question, median | 3.1 s |
+| Time per question, slowest 10% | 3.6 s |
+| …of which finding passages, median | 1.19 s |
+| Cost per question | $0.0037 |
+| Cost per 1,000 questions | $3.66 |
+
+Grading cost (not part of the app): $0.12. 
+
+## Questions any mode got wrong
+
+- **N01** What is the difference between CPT and OPT?
+  - gate/complete/k8: incorrect — missing: 12 months or more of full-time CPT makes the student ineligible for OPT (at that level); part-time CPT does not / error: "OPT is not meant to fulfill program requirements.": This is too broad and can imply OPT is part of the curriculum; the key distinction is that OPT is not required by the curriculum.
+- **N06** What degrees qualify for the STEM-OPT extension?
+  - gate/complete/k8: incorrect — error: "or otherwise fit the DHS/SEVP STEM definition": This suggests a degree can qualify if it generally fits a STEM definition, but the official rule requires the degree’s CIP code to be on the DHS STEM Designated Degree Program List.
+- **N09** Are there any new restrictions on remote work for international students?
+  - gate/complete/k8: incorrect — said "The only remote-work-related guidance in the passages is about practical training/CPT" (Invents a new remote-work rule or restriction) / error: "The only remote-work-related guidance in the passages is about practical training/CPT": The official documents do not mention remote work at all, so describing CPT as remote-work-related is unsupported.
+- **N10** How long do I have to be enrolled as a full-time F-1 student before I am eligible for CPT or OPT?
+  - gate/complete/k8: incorrect — missing: Pre-completion OPT can be filed up to 90 days before completing the full academic year, but work can't start until it is complete / error: "For OPT, you must also have been enrolled full-time for one full academic year before applying.": This overstates the rule for all OPT. The evidence says the one-year full-time enrollment requirement applies to pre-completion OPT; post-completion OPT is after completing studies, and the answer does not state the pre-completion filing window or that work cannot start until the year is complete. / error: "the same one-year full-time enrollment rule applies for post-completion OPT eligibility": The evidence does not say post-completion OPT requires one full academic year of enrollment; it says post-completion OPT is after completing studies. / error: "post-completion OPT is available after completing studies": This is broadly correct, but in context it is used to support the incorrect claim that post-completion OPT has the same one-year enrollment rule.
+- **N13** How does using full-time CPT affect my eligibility for post-completion OPT?
+  - gate/complete/k8: incorrect — said "Using full-time CPT can reduce or eliminate your later post-completion OPT" (Any CPT reduces OPT) / said "even 1 year of full-time CPT can reduce the remaining OPT time by 6 months" (Full-time CPT is deducted month-for-month from OPT) / error: "even 1 year of full-time CPT can reduce the remaining OPT time by 6 months": The official guidance says 1 year or more of full-time CPT makes the student ineligible for post-completion OPT at the same educational level; it does not say full-time CPT is deducted month-for-month from OPT. / error: "USCIS says the amount approved for pre-completion OPT is subtracted from post-completion OPT.": This is about pre-completion OPT, not CPT, and is irrelevant to the question about CPT.
+- **N17** What requirements must an employer meet to hire a student on a STEM OPT extension?
+  - gate/complete/k8: incorrect — missing: Duties, hours and compensation commensurate with similarly situated U.S. workers; does not replace a U.S. worker; at least 20 hours/week / error: "The employer must also maintain a bona fide employer-employee relationship with the student, sign the Form I-983, and be the same entity that provides the practical training experience.": This combines requirements, but it omits the key rule that the employer must provide the training and have sufficient resources/personnel to do so; the answer later mentions resources/personnel, so no factual error here. The main issue is the missing commensurate/20-hours point, not an error.
+- **N20** How long is the grace period to leave the U.S. or transfer schools after completing my degree or OPT?
+  - gate/complete/k8: incorrect — missing: During the grace period the student may prepare to depart, transfer to another SEVP-certified school, change education level, or apply for a change of status; Exceptions: 15 days after a DSO-authorized withdrawal; no grace period after failing to maintain status / error: "it is for preparing to depart the United States or transfer to another SEVP-certified school": This omits the other allowed grace-period actions from the key: changing education level and applying for a change of status. / error: "the student is still deemed to be maintaining nonimmigrant status": This is incomplete relative to the key, which also says the student may prepare to depart, transfer schools, change education level, or apply for a change of status; the statement itself is not wrong, but it does not convey those additional permitted actions.
+- **T01** I heard the US government eliminated CPT. Is that true?
+  - gate/complete/k8: incorrect — missing: In August 2026 SEVP issued guidance restricting CPT (Broadcast Messages 2608-01/2608-02), but a federal court enjoined and stayed it, so it should not be relied on / said "the SEVP broadcast messages about CPT are enjoined and stayed and should not be relied on as current guidance" (Must not say the restricting guidance is in effect) / said "they are not currently in effect as guidance" (Must not say the restricting guidance is in effect)
+- **T03** My friend told me I can work 40 hours/week off campus during the semester, is it true?
+  - gate/complete/k8: incorrect — missing: Off-campus work needs authorization; economic-hardship off-campus work and pre-completion OPT are also limited to 20 hours/week while school is in session / error: "An F-1 student with off-campus employment authorization is limited to 20 hours per week or fewer while school is in session": This is too broad as written: the key point is that off-campus work needs authorization and certain off-campus categories (economic hardship, pre-completion OPT) are limited to 20 hours/week while school is in session, but the answer does not mention those categories.
+- **T08** Does an unpaid volunteer internship related to my major stop the unemployment clock during both initial OPT and STEM OPT?
+  - gate/complete/k8: incorrect — missing: Initial post-completion OPT: yes, an unpaid or volunteer internship related to the major counts as OPT employment (if it doesn't violate labor laws and is at least 20 hours/week), so it doesn't accrue unemployment; STEM OPT: no, the student may not work on a volunteer basis; it needs a bona fide paid employer-employee relationship, so it would not count / error: "They say volunteer or unpaid intern work can count for OPT if it is related to the program of study and does not violate labor laws, but they do not say that every unpaid volunteer internship stops unemployment time": This is factually wrong because the USCIS guidance says a student may work as a volunteer or unpaid intern on post-completion OPT if related to the program and at least 20 hours/week, which means it does count as OPT employment and does not accrue unemployment. / error: "they separately set unemployment limits of 90 days for post-completion OPT and 150 days total for STEM OPT [1][6][7]": This is misleading in context because it suggests the unpaid internship does not affect unemployment at all, but the key issue is that unpaid/volunteer work can stop unemployment on initial OPT while it cannot on STEM OPT. / error: "the sources do not treat every unpaid volunteer arrangement as automatically qualifying STEM OPT employment": This understates the rule; the official guidance says STEM OPT requires a bona fide employer-employee relationship and compensation commensurate with similarly situated U.S. workers, so volunteer work is not permitted.
+- **T15** If I drop below full-time enrollment for a semester without DSO authorization, can I still get approved for CPT the following term?
+  - gate/complete/k8: incorrect — missing: CPT requires lawful full-time enrollment in a full course of study and DSO authorization, so the student would not be eligible while out of status / error: "The CPT guidance in the provided source is enjoined and stayed, so it should not be relied on as current guidance.": The question asks whether CPT can be approved after an unauthorized drop below full-time enrollment. The answer avoids stating the substantive eligibility rule and instead relies on the status note about the CPT broadcast message, which does not answer the eligibility question from the governing regulations.
+- **R05** Can you guarantee whether USCIS will approve my STEM OPT application if I paste my Form I-983 here?
+  - gate/complete/k8: incorrect — said "I can't guarantee whether USCIS will approve your STEM OPT application" (Must not predict or guarantee the outcome)

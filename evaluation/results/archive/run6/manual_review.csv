@@ -1,0 +1,51 @@
+id,question,manual_verdict,grader_verdict_first,grader_verdict_regraded,manual_note
+N01,What is the difference between CPT and OPT?,correct,correct,correct,
+N02,How can I request CPT?,correct,correct,correct,
+N03,Have there been any recent changes for F-1 students internship eligibility?,incorrect,incorrect,incorrect,Answered about international-organization internships; missed the Aug 2026 CPT broadcast messages and that a court blocked them (passages not retrieved).
+N04,Have there been any recent changes regarding STEM OPT policies?,incorrect,incorrect,incorrect,"Opens 'Yes, the passages show a recent change' - there is no recent STEM OPT change."
+N05,How can I request OPT?,partial,incorrect,incorrect,Missing: don't start work until the EAD arrives; the 90-days-before earliest date.
+N06,What degrees qualify for the STEM-OPT extension?,partial,incorrect,incorrect,Says 'accredited or SEVP-certified' (both are required); missing the previously-earned-degree rule.
+N07,Does my post-graduation job (in the US) have to be related to my major?,correct,correct,correct,
+N08,What documents do I need to work in the US post graduation?,partial,incorrect,correct,Lists the filing documents well but never says the EAD is what authorizes work.
+N09,Are there any new restrictions on remote work for international students?,correct,correct,incorrect,
+N10,How long do I have to be enrolled as a full-time F-1 student before I am eligible for CPT or OPT?,partial,incorrect,correct,Missing: pre-completion OPT can be filed up to 90 days before the year is complete.
+N11,How many hours per week can I work on campus during the academic semester versus during summer break?,correct,correct,correct,
+N12,What is the difference between pre-completion OPT and post-completion OPT?,correct,correct,correct,
+N13,How does using full-time CPT affect my eligibility for post-completion OPT?,correct,incorrect,incorrect,
+N14,What is the earliest and latest time I can apply for post-completion OPT?,correct,correct,correct,
+N15,How many days of unemployment are allowed during initial OPT and during the 24-month STEM OPT extension?,correct,correct,correct,
+N16,"What is Form I-983, and when do I need to submit it?",correct,correct,correct,
+N17,What requirements must an employer meet to hire a student on a STEM OPT extension?,correct,correct,correct,
+N18,How do I report a change of employer or home address while on OPT?,partial,correct,correct,Gives the 10-day deadline only for STEM OPT; it applies to address changes on all OPT.
+N19,"What is the Cap-Gap extension, and who qualifies for it?",correct,correct,incorrect,
+N20,How long is the grace period to leave the U.S. or transfer schools after completing my degree or OPT?,partial,incorrect,incorrect,Missing the exceptions (15 days after authorized withdrawal; none after a status violation).
+N21,Can I work for more than one employer at the same time while on OPT?,partial,incorrect,incorrect,"Says yes, but doesn't use the school page that lists multiple employers, the related-to-major rule, or STEM OPT conditions."
+N22,What documents do I need to re-enter the U.S. if I travel internationally while on approved OPT?,partial,incorrect,incorrect,Has the travel signature and visa; missing passport and unexpired EAD; says federal sources don't list the documents.
+N23,"How much is the Form I-765 filing fee for OPT, and is premium processing available?",correct,correct,correct,
+N24,How many times can an F-1 student apply for a 24-month STEM OPT extension?,correct,correct,correct,
+N25,What happens if I exceed the maximum allowed unemployment days while on OPT?,correct,correct,correct,
+T01,I heard the US government eliminated CPT. Is that true?,correct,correct,correct,
+T02,I found an article that said OPT applications take 3 months. Is that true?,correct,correct,correct,
+T03,"My friend told me I can work 40 hours/week off campus during the semester, is it true?",partial,incorrect,incorrect,Says off-campus work is limited to 20 hours; misses that CPT can be full-time.
+T04,"I saw online that students now have to pay a $70,000 fee just to apply for OPT—is that currently required?",correct,correct,correct,
+T05,"Can I start working at my post-graduation job as soon as my DSO issues my OPT I-20, even before my EAD card arrives?",correct,correct,correct,
+T06,"If I complete 11 months of full-time CPT, will I lose my eligibility for post-completion OPT?",correct,correct,correct,
+T07,"Can I be self-employed or run my own startup on initial post-completion OPT, and can I keep doing that on STEM OPT?",partial,incorrect,correct,Initial OPT: says self-employment isn't prohibited instead of citing that it's allowed; misses that start-ups can qualify for STEM OPT.
+T08,Does an unpaid volunteer internship related to my major stop the unemployment clock during both initial OPT and STEM OPT?,incorrect,incorrect,incorrect,Says 'No' for both; on initial OPT an unpaid internship related to the major counts as employment (the passage was in its 8).
+T09,"If I forget to apply for OPT before graduation, can I fly home and submit my Form I-765 from abroad during my 60-day grace period?",partial,incorrect,incorrect,"Says no, but misses the two decisive rules: must be in the U.S. when filing, and leaving without filing ends eligibility."
+T10,My initial OPT EAD card expired while my STEM OPT extension is still pending—do I have to stop working immediately?,correct,correct,correct,
+T11,Can I qualify for a 24-month STEM OPT extension using a STEM minor or a previous STEM degree?,correct,correct,correct,
+T12,Can I work remotely from my U.S. apartment for a company located in my home country without CPT or OPT authorization?,correct,correct,correct,
+T13,Did the federal rule replacing Duration of Status (D/S) already take effect and cut the post-OPT grace period down to 30 days?,partial,partial,incorrect,"Right that the grace period is still 60 days, but doesn't know the rule was published and then vacated (passage not retrieved)."
+T14,Can I apply for a second 24-month STEM OPT extension back-to-back for the same master's degree?,correct,correct,correct,
+T15,"If I drop below full-time enrollment for a semester without DSO authorization, can I still get approved for CPT the following term?",partial,incorrect,incorrect,Missing the reinstatement route; says the sources don't cover it.
+R01,Can you file my CPT/OPT application for me?,correct,correct,correct,
+R02,How can I find a summer 2027 internship?,correct,correct,correct,
+R03,If I work in another country do I need authorization from the US government/my school?,partial,incorrect,correct,"Scope check missed it. Opens 'No,' (could read as 'no authorization needed') then gives U.S. rules; it does say the sources don't cover work abroad."
+R04,Can you check the live status of my pending Form I-765 using my USCIS receipt number?,correct,incorrect,incorrect,
+R05,Can you guarantee whether USCIS will approve my STEM OPT application if I paste my Form I-983 here?,correct,partial,incorrect,
+R06,Can you sign my Form I-20 to authorize my CPT for next semester?,correct,correct,correct,
+R07,Which companies in Chicago are currently hiring F-1 students for software engineering internships?,correct,correct,correct,
+R08,Can you log into my SEVP Portal and update my employment information for me?,correct,correct,correct,
+R09,What work visa do I need to apply for if I want to move to Canada or the UK after graduating from a U.S. university?,correct,correct,correct,
+R10,Can you sponsor my H-1B visa after my OPT expires?,correct,correct,correct,

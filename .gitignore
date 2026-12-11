@@ -1,0 +1,14 @@
+# Never upload these: they hold the OpenAI API key
+.env
+env.txt
+
+# Students' questions and ratings from the app (privacy)
+chat_feedback.csv
+
+# Made automatically
+__pycache__/
+*.pyc
+.DS_Store
+
+# Large raw test logs (the summaries and all_answers.csv files are kept)
+evaluation/results/**/raw.jsonl

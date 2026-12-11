@@ -1,0 +1,47 @@
+# F-1 Compass look and feel. Light and dark modes (the reader can switch in the ⋮ menu → Settings).
+# Change colors here; everything in the app follows them.
+
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+baseFontSize = 15
+baseRadius = "0.75rem"
+buttonRadius = "0.75rem"
+showSidebarBorder = false
+linkUnderline = false
+
+[theme.light]
+primaryColor = "#2F5BD3"            # compass blue: buttons, links, highlights
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F5FA"
+textColor = "#111827"
+borderColor = "#E3E7EF"
+linkColor = "#2F5BD3"
+blueColor = "#2F5BD3"
+
+[theme.light.sidebar]
+backgroundColor = "#F6F7FB"
+secondaryBackgroundColor = "#ECEFF6"
+textColor = "#111827"
+borderColor = "#E3E7EF"
+primaryColor = "#2F5BD3"
+linkColor = "#2F5BD3"
+
+[theme.dark]
+primaryColor = "#4C73E6"
+backgroundColor = "#0C111D"
+secondaryBackgroundColor = "#161C2C"
+textColor = "#E6E9F2"
+borderColor = "#262F45"
+linkColor = "#8EA8FF"
+blueColor = "#8EA8FF"
+
+[theme.dark.sidebar]
+backgroundColor = "#111727"
+secondaryBackgroundColor = "#1B2336"
+textColor = "#E6E9F2"
+borderColor = "#262F45"
+primaryColor = "#4C73E6"
+linkColor = "#8EA8FF"

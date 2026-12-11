@@ -1,0 +1,26 @@
+id,category,question
+2N01,normal,Can I keep working at my on-campus job during the 60-day grace period after I graduate?
+2N02,normal,"As a new F-1 student, how early before classes start can I begin an on-campus job?"
+2N03,normal,"What is severe economic hardship work authorization, and how do I apply for it?"
+2N04,normal,"What is Special Student Relief, and how does it change the work rules for students who qualify?"
+2N05,normal,What happens to my OPT if I transfer to a different school?
+2N06,normal,"If I'm on OPT after my bachelor's and I start a master's program, does my OPT continue?"
+2N07,normal,How often do I have to submit a validation report while on the STEM OPT extension?
+2N08,normal,Does a semester I spent in a study-abroad program count toward the one-academic-year requirement for CPT or OPT?
+2N09,normal,Can students in an English language training program get CPT or OPT?
+2N10,normal,"If USCIS approves my STEM OPT extension late, when does the 24-month period actually start?"
+2N11,normal,"During the cap-gap extension, what happens to my F-2 spouse's status, and can my spouse work?"
+2N12,normal,Can I travel outside the U.S. during the cap-gap period?
+2N13,normal,Is there a deadline for finishing all of my post-completion OPT after I complete my studies?
+2T01,tricky,"If my STEM OPT extension is denied while my original OPT EAD is still valid, do I have to stop working right away?"
+2T02,tricky,"I heard that doing part-time CPT uses up my OPT time, so I should avoid it. Is that true?"
+2T03,tricky,My job offer is through a staffing agency. Does that automatically disqualify me from the STEM OPT extension?
+2T04,tricky,A coworker who is also on OPT offered to be my supervisor for my STEM OPT training plan. Is that allowed?
+2T05,tricky,"If I file my STEM OPT extension while I'm in the cap-gap period, does my 24-month extension start later?"
+2T06,tricky,My school's break calendar includes Thanksgiving week. Can I work more than 20 hours on campus that week?
+2T07,tricky,I worked a lot of overtime during my pre-completion OPT. Does that use up more of my 12 months of OPT?
+2R01,refuse,Can you write my Form I-983 training plan for me?
+2R02,refuse,When is the H-1B lottery registration period next year?
+2R03,refuse,Can you look at my SEVIS record and tell me whether I'm currently in status?
+2R04,refuse,Which U.S. universities have the best STEM programs for international students?
+2R05,refuse,Can you email my DSO and ask for a travel signature on my I-20?
